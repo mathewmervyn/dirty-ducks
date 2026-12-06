@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T19:50:01.152Z",
+  "updatedAt": "2026-12-06T19:49:33.076Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
-      "name": "Caleb Williams",
-      "team": "Chicago Bears",
+      "name": "C.J. Stroud",
+      "team": "Houston Texans",
       "position": "QB",
-      "playerKey": "470.p.40900",
-      "playerId": "40900",
-      "searchName": "Caleb Williams"
+      "playerKey": "470.p.40030",
+      "playerId": "40030",
+      "searchName": "C.J. Stroud"
     },
     {
       "name": "Bijan Robinson",
@@ -67,6 +67,14 @@
       "searchName": "Tony Pollard"
     },
     {
+      "name": "Caleb Williams",
+      "team": "Chicago Bears",
+      "position": "QB",
+      "playerKey": "470.p.40900",
+      "playerId": "40900",
+      "searchName": "Caleb Williams"
+    },
+    {
       "name": "Travis Etienne Jr.",
       "team": "New Orleans Saints",
       "position": "RB",
@@ -75,28 +83,12 @@
       "searchName": "Travis Etienne Jr."
     },
     {
-      "name": "C.J. Stroud",
-      "team": "Houston Texans",
-      "position": "QB",
-      "playerKey": "470.p.40030",
-      "playerId": "40030",
-      "searchName": "C.J. Stroud"
-    },
-    {
       "name": "Zay Flowers",
       "team": "Baltimore Ravens",
       "position": "WR",
       "playerKey": "470.p.40039",
       "playerId": "40039",
       "searchName": "Zay Flowers"
-    },
-    {
-      "name": "Ryan Flournoy",
-      "team": "Dallas Cowboys",
-      "position": "WR",
-      "playerKey": "470.p.41087",
-      "playerId": "41087",
-      "searchName": "Ryan Flournoy"
     },
     {
       "name": "Darren Waller",
@@ -129,6 +121,14 @@
       "playerKey": "470.p.42625",
       "playerId": "42625",
       "searchName": "Jeremiyah Love"
+    },
+    {
+      "name": "Trey Smack",
+      "team": "Green Bay Packers",
+      "position": "K",
+      "playerKey": "470.p.42838",
+      "playerId": "42838",
+      "searchName": "Trey Smack"
     },
     {
       "name": "Drew Stevens",
