@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:02:01.159Z",
+  "updatedAt": "2026-12-10T02:19:53.227Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
@@ -107,6 +107,14 @@
       "searchName": "Omar Cooper Jr."
     },
     {
+      "name": "Caleb Douglas",
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "playerKey": "470.p.42697",
+      "playerId": "42697",
+      "searchName": "Caleb Douglas"
+    },
+    {
       "name": "Davante Adams",
       "team": "Los Angeles Rams",
       "position": "WR",
@@ -129,14 +137,6 @@
       "playerKey": "470.p.43370",
       "playerId": "43370",
       "searchName": "Drew Stevens"
-    },
-    {
-      "name": "Trey Smack",
-      "team": "Green Bay Packers",
-      "position": "K",
-      "playerKey": "470.p.42838",
-      "playerId": "42838",
-      "searchName": "Trey Smack"
     },
     {
       "name": "Buccaneers",
