@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:13:27.827Z",
+  "updatedAt": "2026-12-12T05:01:01.876Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
@@ -75,14 +75,6 @@
       "searchName": "Emmett Johnson"
     },
     {
-      "name": "Tank Dell",
-      "team": "Houston Texans",
-      "position": "WR",
-      "playerKey": "470.p.40097",
-      "playerId": "40097",
-      "searchName": "Tank Dell"
-    },
-    {
       "name": "Trey McBride",
       "team": "Arizona Cardinals",
       "position": "TE",
@@ -113,6 +105,14 @@
       "playerKey": "470.p.42697",
       "playerId": "42697",
       "searchName": "Caleb Douglas"
+    },
+    {
+      "name": "Sione Vaki",
+      "team": "Detroit Lions",
+      "position": "RB",
+      "playerKey": "470.p.41006",
+      "playerId": "41006",
+      "searchName": "Sione Vaki"
     },
     {
       "name": "Davante Adams",
