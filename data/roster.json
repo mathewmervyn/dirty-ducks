@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:01:01.876Z",
+  "updatedAt": "2026-12-13T03:52:21.556Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
@@ -27,14 +27,6 @@
       "searchName": "Tony Pollard"
     },
     {
-      "name": "Jordyn Tyson",
-      "team": "New Orleans Saints",
-      "position": "WR",
-      "playerKey": "470.p.42630",
-      "playerId": "42630",
-      "searchName": "Jordyn Tyson"
-    },
-    {
       "name": "Tetairoa McMillan",
       "team": "Carolina Panthers",
       "position": "WR",
@@ -51,6 +43,14 @@
       "searchName": "Zay Flowers"
     },
     {
+      "name": "Omar Cooper Jr.",
+      "team": "New York Jets",
+      "position": "WR",
+      "playerKey": "470.p.42652",
+      "playerId": "42652",
+      "searchName": "Omar Cooper Jr."
+    },
+    {
       "name": "Darren Waller",
       "team": "Carolina Panthers",
       "position": "TE",
@@ -65,6 +65,14 @@
       "playerKey": "470.p.33413",
       "playerId": "33413",
       "searchName": "Travis Etienne Jr."
+    },
+    {
+      "name": "Jordyn Tyson",
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "playerKey": "470.p.42630",
+      "playerId": "42630",
+      "searchName": "Jordyn Tyson"
     },
     {
       "name": "Emmett Johnson",
@@ -89,14 +97,6 @@
       "playerKey": "470.p.40900",
       "playerId": "40900",
       "searchName": "Caleb Williams"
-    },
-    {
-      "name": "Omar Cooper Jr.",
-      "team": "New York Jets",
-      "position": "WR",
-      "playerKey": "470.p.42652",
-      "playerId": "42652",
-      "searchName": "Omar Cooper Jr."
     },
     {
       "name": "Caleb Douglas",
