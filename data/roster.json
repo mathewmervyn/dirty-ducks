@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:09:14.942Z",
+  "updatedAt": "2026-12-15T09:25:29.565Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
@@ -43,6 +43,30 @@
       "searchName": "Zay Flowers"
     },
     {
+      "name": "Caleb Douglas",
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "playerKey": "470.p.42697",
+      "playerId": "42697",
+      "searchName": "Caleb Douglas"
+    },
+    {
+      "name": "Trey McBride",
+      "team": "Arizona Cardinals",
+      "position": "TE",
+      "playerKey": "470.p.34010",
+      "playerId": "34010",
+      "searchName": "Trey McBride"
+    },
+    {
+      "name": "Jeremiyah Love",
+      "team": "Arizona Cardinals",
+      "position": "RB",
+      "playerKey": "470.p.42625",
+      "playerId": "42625",
+      "searchName": "Jeremiyah Love"
+    },
+    {
       "name": "Omar Cooper Jr.",
       "team": "New York Jets",
       "position": "WR",
@@ -51,20 +75,20 @@
       "searchName": "Omar Cooper Jr."
     },
     {
-      "name": "Cade Otton",
-      "team": "Tampa Bay Buccaneers",
-      "position": "TE",
-      "playerKey": "470.p.34062",
-      "playerId": "34062",
-      "searchName": "Cade Otton"
-    },
-    {
       "name": "Travis Etienne Jr.",
       "team": "New Orleans Saints",
       "position": "RB",
       "playerKey": "470.p.33413",
       "playerId": "33413",
       "searchName": "Travis Etienne Jr."
+    },
+    {
+      "name": "Cade Otton",
+      "team": "Tampa Bay Buccaneers",
+      "position": "TE",
+      "playerKey": "470.p.34062",
+      "playerId": "34062",
+      "searchName": "Cade Otton"
     },
     {
       "name": "Jordyn Tyson",
@@ -83,14 +107,6 @@
       "searchName": "Emmett Johnson"
     },
     {
-      "name": "Trey McBride",
-      "team": "Arizona Cardinals",
-      "position": "TE",
-      "playerKey": "470.p.34010",
-      "playerId": "34010",
-      "searchName": "Trey McBride"
-    },
-    {
       "name": "Caleb Williams",
       "team": "Chicago Bears",
       "position": "QB",
@@ -99,36 +115,12 @@
       "searchName": "Caleb Williams"
     },
     {
-      "name": "Caleb Douglas",
-      "team": "Miami Dolphins",
-      "position": "WR",
-      "playerKey": "470.p.42697",
-      "playerId": "42697",
-      "searchName": "Caleb Douglas"
-    },
-    {
-      "name": "Sione Vaki",
-      "team": "Detroit Lions",
-      "position": "RB",
-      "playerKey": "470.p.41006",
-      "playerId": "41006",
-      "searchName": "Sione Vaki"
-    },
-    {
       "name": "Davante Adams",
       "team": "Los Angeles Rams",
       "position": "WR",
       "playerKey": "470.p.27581",
       "playerId": "27581",
       "searchName": "Davante Adams"
-    },
-    {
-      "name": "Jeremiyah Love",
-      "team": "Arizona Cardinals",
-      "position": "RB",
-      "playerKey": "470.p.42625",
-      "playerId": "42625",
-      "searchName": "Jeremiyah Love"
     },
     {
       "name": "Drew Stevens",
