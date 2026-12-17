@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:44:35.249Z",
+  "updatedAt": "2026-12-17T17:37:09.088Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
@@ -59,6 +59,14 @@
       "searchName": "Trey McBride"
     },
     {
+      "name": "Travis Etienne Jr.",
+      "team": "New Orleans Saints",
+      "position": "RB",
+      "playerKey": "470.p.33413",
+      "playerId": "33413",
+      "searchName": "Travis Etienne Jr."
+    },
+    {
       "name": "Jeremiyah Love",
       "team": "Arizona Cardinals",
       "position": "RB",
@@ -73,14 +81,6 @@
       "playerKey": "470.p.42652",
       "playerId": "42652",
       "searchName": "Omar Cooper Jr."
-    },
-    {
-      "name": "Travis Etienne Jr.",
-      "team": "New Orleans Saints",
-      "position": "RB",
-      "playerKey": "470.p.33413",
-      "playerId": "33413",
-      "searchName": "Travis Etienne Jr."
     },
     {
       "name": "Cade Otton",
