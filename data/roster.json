@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T20:45:07.311Z",
+  "updatedAt": "2026-12-22T18:42:56.448Z",
   "teamKey": "470.l.817356.t.1",
   "players": [
     {
-      "name": "Bryce Young",
-      "team": "Carolina Panthers",
+      "name": "Caleb Williams",
+      "team": "Chicago Bears",
       "position": "QB",
-      "playerKey": "470.p.40029",
-      "playerId": "40029",
-      "searchName": "Bryce Young"
+      "playerKey": "470.p.40900",
+      "playerId": "40900",
+      "searchName": "Caleb Williams"
     },
     {
       "name": "Bijan Robinson",
@@ -67,6 +67,14 @@
       "searchName": "Travis Etienne Jr."
     },
     {
+      "name": "Bryce Young",
+      "team": "Carolina Panthers",
+      "position": "QB",
+      "playerKey": "470.p.40029",
+      "playerId": "40029",
+      "searchName": "Bryce Young"
+    },
+    {
       "name": "C.J. Stroud",
       "team": "Houston Texans",
       "position": "QB",
@@ -89,14 +97,6 @@
       "playerKey": "470.p.42652",
       "playerId": "42652",
       "searchName": "Omar Cooper Jr."
-    },
-    {
-      "name": "Caleb Williams",
-      "team": "Chicago Bears",
-      "position": "QB",
-      "playerKey": "470.p.40900",
-      "playerId": "40900",
-      "searchName": "Caleb Williams"
     },
     {
       "name": "Davante Adams",
